@@ -16,6 +16,8 @@ I am supported by the U.S. National Science Foundation:
 
 This page contains a list of peer-reviewed papers and preprints. It is updated periodically. You can also find my articles on <u><a href="https://scholar.google.com/citations?user=ioEjpX4AAAAJ&hl=en">my Google Scholar profile</a></u>, or on <u><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1164900">MathSciNet</a></u> (subscription required).
 
+This [repo](https://github.com/yimingzhaomath/AI-Math-Papers) contains a list of AI-generated papers. Please read the project description before accessing the papers.
+
 ## Publications
 - (with D. Xi) Geometric measures for radial Minkowski homomorphisms and Brunn-Minkowski-type inequalities, *submitted in 2026*. [pdf](/files/gmfrmh.pdf)
 - (with D. Xi) Fractional affine area measures. *Journal of the European Mathematical Society*, accepted in June 2026. [pdf](/files/faam.pdf)

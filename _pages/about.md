@@ -23,3 +23,5 @@ Before coming to SU, I was a C.L.E. Moore Instructor at Massachusetts Institute 
 I was briefly at St. John's University as a full-time contract faculty at the rank of Assistant Professor.
 
 I graduated with a Ph.D. in Mathematics from New York University in May, 2017. My dissertation advisors were: [Professor Erwin Lutwak](https://cims.nyu.edu/people/profiles/LUTWAK_Erwin.html), [Professor Deane Yang](https://cims.nyu.edu/~yangd/), and [Professor Gaoyong Zhang](https://cims.nyu.edu/~gaoyong/). I am in great debt to them for the many lessons (both academic and non-academic) they taught me.
+
+This [repo](https://github.com/yimingzhaomath/AI-Math-Papers) contains a list of AI-generated papers. Please read the project description before accessing the papers.
